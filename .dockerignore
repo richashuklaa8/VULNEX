@@ -1,0 +1,4 @@
+node_modules/
+.env
+.solc-cache/
+.DS_Store
